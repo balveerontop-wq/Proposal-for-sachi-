@@ -1,0 +1,44 @@
+import time
+
+def slow_print(text, delay=0.05):
+    for char in text:
+        print(char, end='', flush=True)
+        time.sleep(delay)
+    print()
+
+def puzzle():
+    slow_print("Chalo ek chhota puzzle khelte hain 😊...")
+    slow_print("Mujhe batao, agar 2 + 2 = 4, 3 + 3 = 6, toh Rujul + Sachi = ?")
+    answer = input("Tumhara jawab: ").strip().lower()
+    if "love" in answer or "pyaar" in answer:
+        slow_print("Wah! Tumne sahi samjha ❤️")
+    else:
+        slow_print("Hmmm, sahi answer ye tha: Love 😄❤️")
+
+def propose():
+    slow_print("Sachi, ek important sawaal hai tumhare liye...")
+    slow_print("Kya tum dobara meri zindagi me aaogi? (Yes/No)")
+
+    while True:
+        choice = input("Tumhara jawab: ").strip().lower()
+        if choice == "yes":
+            slow_print("YES!!! ❤️💖")
+            slow_print("Tumhe yaad hai humari sabse pyaari yaadein? 🌸")
+            slow_print("Har muskaan tumhari, har pal mere liye khaas hai 😘")
+            slow_print("Sachi, tumhare bina zindagi adhoori hai. ❤️")
+            break
+        elif choice == "no":
+            slow_print("No? 😢 Tumhe yaad hai, maine hamesha kaha tha 'No ka option nahi'? 😄")
+            slow_print("Chalo ek chhota game khelte hain, shayad tumhe maza aaye!")
+            puzzle()
+            slow_print("Ab tumhare dil se sach poochhta hoon... kya tum Yes bologi? ❤️")
+        else:
+            slow_print("Hmm, Yes ya No me se choose karo 😅")
+
+# Program start
+slow_print("Hey Sachi! 🌹")
+time.sleep(1)
+slow_print("Rujul ki taraf se ek chhota sa surprise message... 💌")
+time.sleep(1)
+propose()
+slow_print("Bas, tumhare haan ka intezaar hai ❤️")
